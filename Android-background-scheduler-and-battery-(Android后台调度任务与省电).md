@@ -1,9 +1,9 @@
-<a href='I. Handler'>I. Handler</a>
-<a href='II. AlarmManager'>II. AlarmManager</a>
-<a href='III. Job Scheduler'>III. Job Scheduler</a>
-<a href='IV. GCM(FCM)'>IV. GCM(FCM)</a>
-<a href='V. Sync Adapter'>V. Sync Adapter</a>
-<a href='VI. Doze Mode'>VI. Doze Mode</a>
+<a href='I. Handler'>I. Handler</a> <br />
+<a href='II. AlarmManager'>II. AlarmManager</a> <br />
+<a href='III. Job Scheduler'>III. Job Scheduler</a> <br />
+<a href='IV. GCM(FCM)'>IV. GCM(FCM)</a> <br />
+<a href='V. Sync Adapter'>V. Sync Adapter</a> <br />
+<a href='VI. Doze Mode'>VI. Doze Mode</a> <br />
 
 ---
 
@@ -94,7 +94,7 @@ void onStopJob(){
 
 > [Transferring Data Using Sync Adapters](https://developer.android.com/training/sync-adapters/index.html)
 
-![](/img/android-scheduler_syncs-adapter.png)
+![](https://blog.dreamtobe.cn/img/android-scheduler_syncs-adapter.png)
 
 #### 1. 使用场景
 
@@ -137,7 +137,7 @@ void onStopJob(){
 
 > 所有任务周期通过移动窗口打包任务执行，并且间隔时间会越来越久。
 
-![](/img/android-scheduler_deep-doze.png)
+![](https://blog.dreamtobe.cn/img/android-scheduler_deep-doze.png)
 
 #### 2. 进入条件
 
@@ -165,7 +165,7 @@ void onStopJob(){
 
 - 相比`Deep Doze Mode`，打包执行任务的频率会更高些。
 
-![](/img/android-scheduler_light-doze.png)
+![](https://blog.dreamtobe.cn/img/android-scheduler_light-doze.png)
 
 #### 2. 进入条件
 
