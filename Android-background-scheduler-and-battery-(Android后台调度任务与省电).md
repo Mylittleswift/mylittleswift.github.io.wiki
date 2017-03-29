@@ -1,11 +1,9 @@
-## Android后台调度任务与省电
-tags:
-- Android
-- Scheduler
-- Job Scheduler
-- Syncs-Adapter
-- AlarmManager
-- Doze Mode
+<a href='I. Handler'>I. Handler</a>
+<a href='II. AlarmManager'>II. AlarmManager</a>
+<a href='III. Job Scheduler'>III. Job Scheduler</a>
+<a href='IV. GCM(FCM)'>IV. GCM(FCM)</a>
+<a href='V. Sync Adapter'>V. Sync Adapter</a>
+<a href='VI. Doze Mode'>VI. Doze Mode</a>
 
 ---
 
@@ -252,14 +250,5 @@ FCM/GCM中高优先级的任务配置中(`"priority" : "high"`) 的消息，在D
 Light: ACTIVE -> IDLE -> IDLE_MAINTENANCE -> OVERRIDE
 Deep: ACTIVE -> IDLE_PENDING -> SENSING -> LOCATING -> IDLE -> IDLE_MAINTENANCE
 ```
-
----
-
-本文已经发布到JackBlog公众号，可请直接访问: [Android后台调度任务与省电 - JacksBlog](http://mp.weixin.qq.com/s?__biz=MzIyMjQxMzAzOA==&mid=2247483685&idx=1&sn=7f548740be9dd4e5b8849b861cb75ec7)
-
----
-
-- [Choosing the Right Background Scheduler in Android](https://www.bignerdranch.com/blog/choosing-the-right-background-scheduler-in-android/)
-- [Diving into Doze Mode for Developers](https://www.bignerdranch.com/blog/diving-into-doze-mode-for-developers/)
 
 ---
